@@ -3,7 +3,7 @@
   "name": "io.github.DreamwayChan/injection-process",
   "title": "AICraft Injection Process",
   "description": "Injection molding first-shot recommendation, multi-objective cycle/stress/weight optimization, and 25-defect tuning API.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "repository": {
     "url": "https://github.com/DreamwayChan/aicraft-mcp-server",
     "source": "github"

@@ -75,6 +75,22 @@
                       "masterbatch_percent": {
                         "type": "number",
                         "description": "Masterbatch ratio in percent (0-20)."
+                      },
+                      "crystallinity": {
+                        "type": "string",
+                        "description": "Polymer crystallinity class: crystalline, semi_crystalline, amorphous, liquid_crystal, or elastomer."
+                      },
+                      "recommend_shear_linear_speed": {
+                        "type": "number",
+                        "description": "Recommended screw shear linear speed, mm/s."
+                      },
+                      "max_sheer_rate": {
+                        "type": "number",
+                        "description": "Maximum allowable shear rate, 1/s."
+                      },
+                      "thermal_sensitivity": {
+                        "type": "string",
+                        "description": "Thermal sensitivity level: low, medium, or high."
                       }
                     }
                   },
@@ -107,6 +123,42 @@
                       "runner_weight": {
                         "type": "number",
                         "description": "Runner/sprue weight in g."
+                      },
+                      "runner_length": {
+                        "type": "number",
+                        "description": "Runner length, mm."
+                      },
+                      "runner_type": {
+                        "type": "string",
+                        "description": "Runner system type: cold, hot, or hot_to_cold."
+                      },
+                      "gate_type": {
+                        "type": "string",
+                        "description": "Gate type, e.g. side, pin, submarine, direct, fan, tab, valve."
+                      },
+                      "gate_shape": {
+                        "type": "string",
+                        "description": "Gate cross-section shape: rectangle or circle."
+                      },
+                      "gate_num": {
+                        "type": "integer",
+                        "description": "Number of gates."
+                      },
+                      "gate_area": {
+                        "type": "number",
+                        "description": "Gate cross-sectional area, cm2."
+                      },
+                      "gate_length": {
+                        "type": "number",
+                        "description": "Rectangular gate length, mm."
+                      },
+                      "gate_width": {
+                        "type": "number",
+                        "description": "Rectangular gate width, mm."
+                      },
+                      "gate_radius": {
+                        "type": "number",
+                        "description": "Circular gate radius, mm."
                       },
                       "product_total_weight": {
                         "type": "number",
@@ -208,6 +260,14 @@
                         "type": "number",
                         "description": "Maximum screw plasticizing rate, g/s."
                       },
+                      "machine_max_opening_and_clamping_stage": {
+                        "type": "integer",
+                        "description": "Maximum configurable mold opening/clamping stages (e.g. 2-5)."
+                      },
+                      "machine_max_ejector_stage": {
+                        "type": "integer",
+                        "description": "Maximum configurable ejector stages (e.g. 2-4)."
+                      },
                       "injector": {
                         "type": "object",
                         "required": [
@@ -222,9 +282,25 @@
                             "type": "number",
                             "description": "Maximum injection stroke, mm."
                           },
+                          "injector_max_holding_pressure": {
+                            "type": "number",
+                            "description": "Maximum settable holding pressure in the machine pressure unit."
+                          },
                           "machine_barrel_temperature_stage": {
                             "type": "integer",
                             "description": "Number of barrel temperature zones."
+                          },
+                          "machine_max_injection_stage": {
+                            "type": "integer",
+                            "description": "Maximum configurable injection stages."
+                          },
+                          "machine_max_holding_stage": {
+                            "type": "integer",
+                            "description": "Maximum configurable holding stages."
+                          },
+                          "machine_max_metering_stage": {
+                            "type": "integer",
+                            "description": "Maximum configurable metering stages."
                           }
                         }
                       }
@@ -490,6 +566,25 @@
                             "critical"
                           ],
                           "description": "Defect severity. Use one of the enum values, or a number from 0 to 1."
+                        },
+                        "position": {
+                          "type": "string",
+                          "enum": [
+                            "unspecified",
+                            "near_gate",
+                            "part_body",
+                            "far_gate"
+                          ],
+                          "description": "Optional defect location on the part: unspecified (default), near_gate, part_body, or far_gate."
+                        },
+                        "feedback": {
+                          "type": "string",
+                          "enum": [
+                            "good",
+                            "unchanged",
+                            "bad"
+                          ],
+                          "description": "Optional effect of the previous tuning step on this defect."
                         }
                       }
                     }
