@@ -546,6 +546,7 @@
                             "WARPING",
                             "GATEMARK",
                             "SHADING",
+                            "WATERRIPPLE",
                             "DELAYEDFLOW",
                             "HEAVYWEIGHT",
                             "LIGHTWEIGHT",

@@ -116,7 +116,7 @@ _TOOLS = (
             "Call schema first for defect codes. "
             "Also pass available context (polymer_abbreviation, product_ave_thickness, "
             "injector_max_injection_pressure, actual_injection_peak_pressure) when known. "
-            "Result includes thinking.trial_contract with controlled-trial verification "
+            "Result includes thinking.stability.margins and thinking.trial_contract with controlled-trial verification "
             "steps, stop conditions, coupled risk warnings, and reverse-order rollback."
         ),
         "inputSchema": _OPTIMIZE_SCHEMA,
