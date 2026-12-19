@@ -168,6 +168,18 @@
                         "type": "number",
                         "description": "Total projected area on parting plane, cm2. Enables clamping force calculation."
                       },
+                      "runner_projected_area_cm2": {
+                        "type": "number",
+                        "description": "Optional cold-runner projected area on parting plane, cm2 (added to projected_area_cm2)."
+                      },
+                      "part_geometry": {
+                        "type": "string",
+                        "enum": [
+                          "plate",
+                          "cylinder"
+                        ],
+                        "description": "Optional cooling heat-conduction geometry: plate (default) or cylinder."
+                      },
                       "product_length_mm": {
                         "type": "number",
                         "description": "Part bounding-box length, mm. Sets uncompressible low-pressure mold protection floor."
@@ -577,6 +589,18 @@
                             "far_gate"
                           ],
                           "description": "Optional defect location on the part: unspecified (default), near_gate, part_body, or far_gate."
+                        },
+                        "symptom": {
+                          "type": "string",
+                          "enum": [
+                            "moisture_silver",
+                            "degradation_yellow",
+                            "gate_blush",
+                            "trapped_air",
+                            "cold_hesitation",
+                            "suckback_air"
+                          ],
+                          "description": "Optional splay/gas-mark subtype hint for targeted velocity tuning."
                         },
                         "feedback": {
                           "type": "string",
