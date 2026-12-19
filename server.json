@@ -1,11 +1,11 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.DreamwayChan/injection-process",
+  "name": "io.github.aicraft-industrial/injection-process",
   "title": "AICraft Injection Process",
   "description": "Injection molding first-shot recommendation, multi-objective cycle/stress/weight optimization, and 25-defect tuning API.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "repository": {
-    "url": "https://github.com/DreamwayChan/aicraft-mcp-server",
+    "url": "https://github.com/aicraft-industrial/aicraft-mcp-server",
     "source": "github"
   },
   "remotes": [

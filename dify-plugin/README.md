@@ -29,6 +29,6 @@ Give your Dify Agents, Chatflows, and Workflows industrial-grade **scientific in
 
 - Website & Subscription: https://aicraft4injection.com
 - Technical Guide & FAQ: https://aicraft4injection.com/content
-- Source Repository: https://github.com/DreamwayChan/aicraft-mcp-server
+- Source Repository: https://github.com/aicraft-industrial/aicraft-mcp-server
 - Privacy Policy: https://aicraft4injection.com/legal/privacy
 - Support & Contact: mosschan550@gmail.com
