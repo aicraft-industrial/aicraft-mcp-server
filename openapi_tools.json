@@ -76,6 +76,33 @@
                         "type": "number",
                         "description": "Masterbatch ratio in percent (0-20)."
                       },
+                      "colorant_type": {
+                        "type": "string",
+                        "enum": [
+                          "none",
+                          "matched_masterbatch",
+                          "universal_masterbatch",
+                          "liquid_color",
+                          "dry_pigment",
+                          "precompounded"
+                        ],
+                        "description": "Optional colorant carrier system."
+                      },
+                      "functional_additives": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "enum": [
+                            "antimicrobial",
+                            "flame_retardant",
+                            "uv_hals",
+                            "lubricant_wax",
+                            "glass_fiber",
+                            "regrind"
+                          ]
+                        },
+                        "description": "Optional functional additive packages compounded or dosed with the resin."
+                      },
                       "crystallinity": {
                         "type": "string",
                         "description": "Polymer crystallinity class: crystalline, semi_crystalline, amorphous, liquid_crystal, or elastomer."
@@ -598,9 +625,14 @@
                             "gate_blush",
                             "trapped_air",
                             "cold_hesitation",
-                            "suckback_air"
+                            "suckback_air",
+                            "additive_incompatibility",
+                            "delamination_peeling",
+                            "liquid_color_slip",
+                            "pigment_warpage",
+                            "purge_residue"
                           ],
-                          "description": "Optional splay/gas-mark subtype hint for targeted velocity tuning."
+                          "description": "Optional splay/gas-mark or masterbatch/additive incompatibility subtype hint."
                         },
                         "feedback": {
                           "type": "string",
@@ -872,6 +904,53 @@
                   "actual_product_weight": {
                     "type": "number",
                     "description": "Measured part weight in g."
+                  },
+                  "colorant_type": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "matched_masterbatch",
+                      "universal_masterbatch",
+                      "liquid_color",
+                      "dry_pigment",
+                      "precompounded"
+                    ],
+                    "description": "Optional colorant carrier system used in this run."
+                  },
+                  "functional_additives": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "antimicrobial",
+                        "flame_retardant",
+                        "uv_hals",
+                        "lubricant_wax",
+                        "glass_fiber",
+                        "regrind"
+                      ]
+                    },
+                    "description": "Optional functional additives present in the base resin or dosed masterbatch."
+                  },
+                  "air_shot_observation": {
+                    "type": "string",
+                    "enum": [
+                      "not_checked",
+                      "clean",
+                      "bubbles_foam",
+                      "discolored_odor",
+                      "oily_unmixed"
+                    ],
+                    "description": "Optional 2-minute free air-shot / purge-patty observation."
+                  },
+                  "natural_resin_control_result": {
+                    "type": "string",
+                    "enum": [
+                      "not_tested",
+                      "defect_gone",
+                      "defect_persists"
+                    ],
+                    "description": "Optional 100% natural-resin control-shot outcome (without masterbatch/additives) to isolate formulation vs tooling root causes."
                   }
                 }
               },
